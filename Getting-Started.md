@@ -31,7 +31,9 @@ BAV only cares about the masked segments ( $ ), the other segments will be ignor
 
 ## Notify bugsnag, right here, right now!
 
-Once you've taken care of the whole AppVersion incrementing situation, you can decide if you want to notify Bugsnag of your release directly from this task by checking `Notify Bugsnag`. (But wait, this is a build pipeline? If this is a little premature for your CD\CI pipeline, skip forward to the "Notify Bugsnag Further Up stream" sections)
+Once you've taken care of the whole AppVersion incrementing situation, you can decide if you want to notify Bugsnag of your release directly from this task by checking `Notify Bugsnag`.  
+
+But wait, this is a build pipeline? Sure, if this is a little premature for your CD\CI pipeline, skip forward to the "Notify Bugsnag Further Up stream" sections)
 
 ### Configuring BAV to notify Bugsnag of your release
 
