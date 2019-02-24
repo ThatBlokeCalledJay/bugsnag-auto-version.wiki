@@ -1,51 +1,21 @@
 # This page is still actively being updated
 
-## Json Property Path
-Specify the property path as you would in javascript.  
+### Json File
+Select the json file which contains Bugsnag's AppVersion property, this will most probably be one of your appsettings files, this file can be navigated to by clicking on the [...] button.
+
+### Json Property Path
+This tells Bugsnag Auto Version where in your json object to locate Bugsnag's AppVersion property. You set the path to your property as you would in javascript when targeting an object's properties. For example, if your Bugsnag settings section looks like this  
 
 ```json
-{
-    "MyProperty":"TheValueToUpdate"
+}
+  "Bugsnag": {
+    "ApiKey": "my-super-official-bugsnag-api-key",
+    "AppVersion": "1.0.0",
+    "AutoCaptureSessions": true
 }
 ```
 
-To target the above property `MyProperty` and update it's value, you would set `MyProperty` as your Property Path.
-  
-### Nested objects
-
-```json
-{
-    "Property1": "Value1",
-    "MyNestedObject": {
-        "MyProperty": "TheValueToUpdate"
-    }
-}
-```
-
-In the above example, you would target `MyProperty` the same as you would in javascript `MyNestedObject.MyProperty` You don't have to stop there, you can access properties on objects nested much deeper than that.
-  
-### Nested objects and arrays
-
-```json
-{
-    "Property1": "Value1",
-    "MyNestedObject": {
-        "NestedProperty": [
-            {
-                "Key": "Value1"
-            },
-            {
-                "Key": "Value2"
-            },
-            {
-                "Key": "Value3"
-            }
-        ]
-    }
-}
-```
-
-In the above example, let's say you wanted to target the second instance of `Key` and update it's value. Again, as with javascript, you would specify the property path and an array index like so `MyNestedObject.NestedProperty[1].Key`
+To target the property `AppVersion` and update it's value, you would set `Bugsnag.AppVersion` as your Property Path.
 
 ## Version Masks
 
