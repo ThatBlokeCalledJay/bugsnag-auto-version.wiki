@@ -1,7 +1,7 @@
 # This page is still actively being updated
 
 ## Json Property Path
-Simply specify the property path as you would in javascript.  
+Specify the property path as you would in javascript.  
 
 ```json
 {
@@ -48,6 +48,8 @@ In the above example, you would target `MyProperty` the same as you would in jav
 In the above example, let's say you wanted to target the second instance of `Key` and update it's value. Again, as with javascript, you would specify the property path and an array index like so `MyNestedObject.NestedProperty[1].Key`
 
 ## Version Masks
+
+TODO
 
 ## Notify Bugsnag
 
