@@ -86,4 +86,6 @@ From this point forward, you will need to install Bugsnag Auto Version's little 
 
 As BAV has provided us with an environment variable containing the latest AppVersion, we will be able to hand this over to Bugsnag Notify further upstream after all your build tasks have run successfully.
 
+Get [Bugsnag Notify](https://marketplace.visualstudio.com/items?itemName=ThatBlokeCalledJay.thatblokecalledjay-bugsnagnotify) from the marketplace.
+
 ## Notifying Bugsnag further up-stream, from a separate pipeline.
