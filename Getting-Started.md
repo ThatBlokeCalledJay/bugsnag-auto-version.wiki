@@ -43,6 +43,8 @@ But wait, this is a build pipeline? Sure, if this is a little premature for your
 
 ### Configuring BAV to notify Bugsnag of your release
 
+![Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bav/notify-fields.png)
+
 ### Setting a Source Control Provider
 
 #### Supported Source Control Providers
