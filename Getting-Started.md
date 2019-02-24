@@ -23,9 +23,9 @@ To target the property `AppVersion` and update it's value, you would set `Bugsna
 
 ## Version Masks
 
-Decide which segment of your version number you want to automate. Though you can automate the Major, Minor and Patch segments, it is suggested you only automate the patch segment. Setting a segment's value with $ informs BAV that this segment is to be automated.  
+Decide which segment of your version number you want to automate. Though you can automate the Major, Minor and Patch segments, it is suggested you only automate the patch value, and keep control of you major and minor values manually. Setting a segment's value with $ informs BAV that this segment is to be automated. If you wanted to automate your patch value, your mask would look like so: **0.0.$**
 
-![](https://thatblokecalledjay.blob.core.windows.net/public-images/aav/vmo.png)  
+> Your mask needs to be in a valid version number format: x.x.x where x is an integer or a $ symbol  
 
 BAV only cares about the masked segments ( $ ), the other segments will be ignored. With that in-mind, a valid version format still needs to be provided.
 
