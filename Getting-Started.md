@@ -1,4 +1,4 @@
-Welcome to the bugsnag-auto-version wiki!
+# This page is still actively being updated
 
 ## Json Property Path
 Simply specify the property path as you would in javascript.  
