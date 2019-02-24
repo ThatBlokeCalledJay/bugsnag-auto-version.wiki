@@ -91,3 +91,12 @@ As BAV has provided us with an environment variable containing the latest AppVer
 Get [Bugsnag Notify](https://marketplace.visualstudio.com/items?itemName=ThatBlokeCalledJay.thatblokecalledjay-bugsnagnotify) from the marketplace.
 
 ## Notifying Bugsnag further up-stream, from a separate pipeline.
+
+Get [Bugsnag Notify](https://marketplace.visualstudio.com/items?itemName=ThatBlokeCalledJay.thatblokecalledjay-bugsnagnotify) from the marketplace.
+
+Upcoming features of Bugsnag Auto Version
+- Variable Group Access
+
+Upcoming features of Bugsnag Notify
+- Extract zip files (artifacts)
+- Variable Group Access
