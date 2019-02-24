@@ -31,6 +31,8 @@ BAV only cares about the masked segments ( $ ), the other segments will be ignor
 
 ## Notify Bugsnag, Right Here, Right Now!
 
+Once you've taken care of the whole AppVersion incrementing situation, you can decide if you want to notify Bugsnag of your release directly from this task by checking `Notify Bugsnag`. (If this is a little premature for your pipeline, skip forward to the "Notify Bugsnag Further Up stream" sections)
+
 ### Setting a Source Control Provider
 
 #### Supported Source Control Providers
@@ -73,4 +75,4 @@ The setup is pretty much the same as it would be for GitHub or BitBucket, the di
 ### There's an Output Variable 
 ![Output Variable](https://thatblokecalledjay.blob.core.windows.net/public-images/bav/output-var.png)
 
-## Notifying Bugsnag later, from a separate pipeline.
+## Notifying Bugsnag further up-stream, from a separate pipeline.
