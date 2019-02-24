@@ -74,10 +74,16 @@ The setup is pretty much the same as it would be for GitHub or BitBucket, the di
 
 ## Notifying Bugsnag further up-stream.
 
-At this point, BAV has done all it really needs to, but it still has one last parting gift to offer in the form of an
-Output Variable. This variable, which can be accessed the same way as you would an environment variable, contains the newly generated version number. 
+At this point, BAV has done all it really needs to in the way of incrementing and saving a version number, but it still has one last parting gift to offer in the form of an Output Variable. This variable, which can be accessed the same way as you would an environment variable, contains the newly generated version number.  If you check the `Output Variables` section of the task, you will see the following.
 
-### BAVs parting gift, an Output Variable 
 ![Output Variable](https://thatblokecalledjay.blob.core.windows.net/public-images/bav/output-var.png)
+
+In the above screen shot, I have filled out `BAV1` for the Reference name, but this can be anything, and is used to identify multiple instances of a task. If you look the value below, `BAV1.BUGSNAG_AUTO_VERSION`, this is the variable name which is holding the newly generated version number. This value is now available to any proceeding tasks, further up-stream.
+
+The general idea now, is to allow the rest of your pipeline tasks to run, and if they are all successful, notify Bugsnag.
+
+From this point forward, you will need to install Bugsnag Auto Version's little sister, [Bugsnag Notify](https://marketplace.visualstudio.com/items?itemName=ThatBlokeCalledJay.thatblokecalledjay-bugsnagnotify). Bugsnag Notify is essentially the whole "Notify Bugsnag" section ,broken out into it's own little extension. It's configured, and works exactly the same as it does in BAV, but with the added advantage, it can be run from anywhere at any time, and all you need to do is provide it with some build information and an AppVersion. 
+
+As BAV has provided us with an environment variable containing the latest AppVersion, we will be able to hand this over to Bugsnag Notify further upstream after all your build tasks have run successfully.
 
 ## Notifying Bugsnag further up-stream, from a separate pipeline.
