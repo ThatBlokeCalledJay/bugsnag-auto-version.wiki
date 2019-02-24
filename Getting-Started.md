@@ -1,6 +1,6 @@
 # This page is still actively being updated
 
-# Automatically incrementing Bugsnag's AppVersion
+# Auto-increment Bugsnag's AppVersion
 
 ## Quick setup guide
 
