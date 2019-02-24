@@ -19,11 +19,13 @@ To target the property `AppVersion` and update it's value, you would set `Bugsna
 
 ## Version Masks
 
-TODO
+Decide which segment of your version number you want to automate. Though you can automate the Major, Minor and Patch segments, it is suggested you only automate the patch segment. Setting a segment's value with $ informs BAV that this segment is to be automated.  
 
-## Notify Bugsnag
+![](https://thatblokecalledjay.blob.core.windows.net/public-images/aav/vmo.png)  
 
+BAV only cares about the masked segments ( $ ), the other segments will be ignored. With that in-mind, a valid version format still needs to be provided.
 
+## Notify Bugsnag, Right Here, Right Now!
 
 ### Setting a Source Control Provider
 
@@ -61,3 +63,10 @@ To set this up, choose `Azure DevOps Git (unofficial)` from the Source Control P
 ![Source Control Provider](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields.png)
 
 The setup is pretty much the same as it would be for GitHub or BitBucket, the difference is, as you've seen above, how the information is used and what Bugsnag does with it. Bugsnag Notify as taking the repository information, generating a url which points back to our commit, and passes it to Bugsnag as metadata.
+
+## Notifying Bugsnag further up-stream.
+
+### There's an Output Variable 
+![Output Variable](https://thatblokecalledjay.blob.core.windows.net/public-images/bav/output-var.png)
+
+## Notifying Bugsnag later, from a separate pipeline.
