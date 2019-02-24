@@ -29,9 +29,11 @@ Decide which segment of your version number you want to automate. Though you can
 
 BAV only cares about the masked segments ( $ ), the other segments will be ignored. With that in-mind, a valid version format still needs to be provided.
 
-## Notify Bugsnag, Right Here, Right Now!
+## Notify bugsnag, right here, right now!
 
-Once you've taken care of the whole AppVersion incrementing situation, you can decide if you want to notify Bugsnag of your release directly from this task by checking `Notify Bugsnag`. (If this is a little premature for your pipeline, skip forward to the "Notify Bugsnag Further Up stream" sections)
+Once you've taken care of the whole AppVersion incrementing situation, you can decide if you want to notify Bugsnag of your release directly from this task by checking `Notify Bugsnag`. (But wait, this is a build pipeline? If this is a little premature for your CD\CI pipeline, skip forward to the "Notify Bugsnag Further Up stream" sections)
+
+### Configuring BAV to notify Bugsnag of your release
 
 ### Setting a Source Control Provider
 
@@ -72,7 +74,10 @@ The setup is pretty much the same as it would be for GitHub or BitBucket, the di
 
 ## Notifying Bugsnag further up-stream.
 
-### There's an Output Variable 
+At this point, BAV has done all it really needs to, but it still has one last parting gift to offer in the form of an
+Output Variable. This variable, which can be accessed the same way as you would an environment variable, contains the newly generated version number. 
+
+### BAVs parting gift, an Output Variable 
 ![Output Variable](https://thatblokecalledjay.blob.core.windows.net/public-images/bav/output-var.png)
 
 ## Notifying Bugsnag further up-stream, from a separate pipeline.
