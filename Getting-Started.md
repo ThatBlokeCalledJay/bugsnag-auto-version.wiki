@@ -1,8 +1,14 @@
 # This page is still actively being updated
 
-## Automatically incrementing Bugsnag's AppVersion
+# Automatically incrementing Bugsnag's AppVersion
 
-Description
+## Quick setup guide
+
+1.
+2.
+3.
+
+## In more detail
 
 ### Json File
 Select the json file which contains Bugsnag's AppVersion property, this will most probably be one of your appsettings files, this file can be navigated to by clicking on the [...] button.
