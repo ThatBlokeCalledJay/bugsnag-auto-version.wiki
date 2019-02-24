@@ -45,7 +45,7 @@ But wait, this is a build pipeline? Sure, if this is a little premature for your
 
 ![Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bav/notify-fields.png)
 
-### Setting a Source Control Provider
+### Include source control information
 
 #### Supported Source Control Providers
 
