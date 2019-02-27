@@ -40,7 +40,7 @@ Provide a[DevOps personal access token](https://docs.microsoft.com/en-us/azure/d
   
 ![Example Setup](https://thatblokecalledjay.blob.core.windows.net/public-images/bav/example-fields.png)
 
-#### Notify bugsnag, right here, right now... or not!
+### Notify bugsnag, right here, right now... or not!
 
 Once you've taken care of the whole AppVersion incrementing situation, you can decide if you want to notify Bugsnag of your release directly from this task by checking `Notify Bugsnag`.  
 
@@ -52,7 +52,7 @@ But wait, this is a build pipeline? Sure, if this is a little premature for your
 
 > Checkout Bugsnag's [API docs](https://bugsnagbuildapi.docs.apiary.io/) for more information on the above fields
 
-##### Include source control information
+#### Include source control information
 
 **Supported Source Control Providers**  
 
